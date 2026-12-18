@@ -29,7 +29,7 @@
 		<link rel="stylesheet" href="https://unpkg.com/@phosphor-icons/web@2.1.1/src/regular/style.css" />
 
 		<!-- Hero image is the LCP element — fetch it early. -->
-		<link rel="preload" as="image" href="images/AFRICA%20DIGITAL%20FASHION.png" fetchpriority="high" />
+		<link rel="preload" as="image" href="images/hero-mannequins.webp" type="image/webp" fetchpriority="high" />
 
 		<!-- Tailwind v4 browser build: no install, no build step. See README for the production note. -->
 		<script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
@@ -107,41 +107,40 @@
 		</header>
 
 		<main id="main">
-			<!-- Hero. Layout family: full-bleed poster. Photo fills the section, cream scrim left, poster type on top.
+			<!-- Hero. Layout family: editorial split — poster type left, mannequin cutout right.
 			     Stack discipline unchanged: eyebrow, headline, subtext, one CTA. -->
-			<section class="relative flex min-h-[calc(100svh-72px)] items-center overflow-hidden">
-				<img
-					alt="Agbada and kaftan sets on mannequins in the Jude's Cut studio"
-					class="hero-drift photo absolute inset-0 h-full w-full object-cover"
-					width="404"
-					height="316"
-					fetchpriority="high"
-					src="images/AFRICA DIGITAL FASHION.png"
-				/>
-				<!-- Scrim: solid cream under the text column, opening up to the photo. Mobile keeps a stronger veil. -->
-				<div
-					class="absolute inset-0 bg-[linear-gradient(90deg,#f6f1e7_0%,rgba(246,241,231,0.96)_45%,rgba(246,241,231,0.8)_100%)] lg:bg-[linear-gradient(90deg,#f6f1e7_0%,rgba(246,241,231,0.92)_42%,rgba(246,241,231,0)_74%)]"
-					aria-hidden="true"
-				></div>
+			<section class="overflow-hidden">
+				<div class="mx-auto grid min-h-[calc(100svh-72px)] max-w-7xl items-center gap-10 px-6 py-12 sm:py-16 lg:grid-cols-[1.05fr_0.95fr] lg:gap-12 lg:py-20">
+					<div>
+						<p class="hero-rise hero-rise-1 text-[0.78rem] font-semibold uppercase tracking-[0.2em] text-royal">
+							New season
+						</p>
+						<h1 class="hero-rise hero-rise-2 mt-6 max-w-[12ch] text-[clamp(3.5rem,6.8vw,6rem)] font-semibold leading-[0.98] tracking-[-0.035em]">
+							Dress the part.
+						</h1>
+						<p class="hero-rise hero-rise-3 mt-6 max-w-[26rem] text-lg text-ink-soft">
+							Menswear cut properly. Agbada, senator sets and pant trousers made to be worn every week,
+							not once.
+						</p>
+						<a
+							class="hero-rise hero-rise-4 group mt-9 inline-flex max-w-full items-center gap-2.5 whitespace-nowrap rounded-full bg-royal px-6 py-4 font-semibold text-cream transition-[background-color,transform] duration-200 hover:bg-royal-deep active:scale-[0.98] sm:px-7"
+							href="shop.html"
+						>
+							Shop the collection
+							<i class="ph ph-arrow-right transition-transform duration-300 ease-[cubic-bezier(0.16,1,0.3,1)] group-hover:translate-x-1" aria-hidden="true"></i>
+						</a>
+					</div>
 
-				<div class="relative mx-auto w-full max-w-7xl px-6 py-20 lg:py-24">
-					<p class="hero-rise hero-rise-1 text-[0.78rem] font-semibold uppercase tracking-[0.2em] text-royal">
-						New season
-					</p>
-					<h1 class="hero-rise hero-rise-2 mt-6 max-w-[12ch] text-[clamp(3.5rem,9vw,7.5rem)] font-semibold leading-[0.98] tracking-[-0.035em]">
-						Dress the part.
-					</h1>
-					<p class="hero-rise hero-rise-3 mt-6 max-w-[26rem] text-lg text-ink-soft">
-						Menswear cut properly. Agbada, senator sets and pant trousers made to be worn every week,
-						not once.
-					</p>
-					<a
-						class="hero-rise hero-rise-4 group mt-9 inline-flex max-w-full items-center gap-2.5 whitespace-nowrap rounded-full bg-royal px-6 py-4 font-semibold text-cream transition-[background-color,transform] duration-200 hover:bg-royal-deep active:scale-[0.98] sm:px-7"
-						href="shop.html"
-					>
-						Shop the collection
-						<i class="ph ph-arrow-right transition-transform duration-300 ease-[cubic-bezier(0.16,1,0.3,1)] group-hover:translate-x-1" aria-hidden="true"></i>
-					</a>
+					<div class="hero-rise hero-rise-5 flex justify-center md:justify-end">
+						<img
+							alt="Agbada and kaftan sets displayed on three mannequins"
+							class="hero-photo h-auto w-full max-w-[17rem] object-contain sm:max-w-xs lg:max-h-[min(70vh,34rem)] lg:w-auto lg:max-w-full"
+							width="644"
+							height="672"
+							fetchpriority="high"
+							src="images/hero-mannequins.webp"
+						/>
+					</div>
 				</div>
 			</section>
 
@@ -407,12 +406,12 @@
 
 					<div class="reveal order-2 lg:order-1" data-reveal-delay="80">
 						<img
-							alt="African wax print fabric panels at the Jude's Cut studio"
+							alt="Bolts of African wax print fabric in bright patterns"
 							class="photo mx-auto aspect-[4/5] w-full max-w-sm rounded-3xl border border-gold/20 object-cover lg:max-w-none"
 							width="1000"
 							height="1250"
 							loading="lazy"
-							src="images/www.framer.avif"
+							src="images/wax-print-fabric.jpg"
 						/>
 					</div>
 				</div>

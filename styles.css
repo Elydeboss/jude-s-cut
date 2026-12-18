@@ -34,6 +34,11 @@ body {
 	background-color: var(--color-cream-deep);
 }
 
+/* Hero cutout: same grading, but no box behind the transparent background. */
+.hero-photo {
+	filter: saturate(0.92) contrast(1.03);
+}
+
 :focus-visible {
 	outline: 2px solid var(--color-royal);
 	outline-offset: 3px;
