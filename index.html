@@ -29,7 +29,7 @@
 		<link rel="stylesheet" href="https://unpkg.com/@phosphor-icons/web@2.1.1/src/regular/style.css" />
 
 		<!-- Hero image is the LCP element — fetch it early. -->
-		<link rel="preload" as="image" href="images/image-judecuts.jpg" fetchpriority="high" />
+		<link rel="preload" as="image" href="images/AFRICA%20DIGITAL%20FASHION.png" fetchpriority="high" />
 
 		<!-- Tailwind v4 browser build: no install, no build step. See README for the production note. -->
 		<script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
@@ -69,7 +69,7 @@
 				<a class="inline-flex items-center" href="#main">
 					<img
 						alt="Jude's Cut"
-						class="h-24 w-auto"
+						class="h-12 w-auto"
 						width="35"
 						height="36"
 						src="images/logo.png"
@@ -136,7 +136,7 @@
 						not once.
 					</p>
 					<a
-						class="hero-rise hero-rise-4 group mt-9 inline-flex items-center gap-2.5 whitespace-nowrap rounded-full bg-royal px-7 py-4 font-semibold text-cream transition-[background-color,transform] duration-200 hover:bg-royal-deep active:scale-[0.98]"
+						class="hero-rise hero-rise-4 group mt-9 inline-flex max-w-full items-center gap-2.5 whitespace-nowrap rounded-full bg-royal px-6 py-4 font-semibold text-cream transition-[background-color,transform] duration-200 hover:bg-royal-deep active:scale-[0.98] sm:px-7"
 						href="shop.html"
 					>
 						Shop the collection
@@ -158,7 +158,7 @@
 					<ul class="grid grid-cols-1 gap-8 sm:grid-cols-2 lg:grid-cols-3">
 						<li class="reveal group lg:row-span-2">
 							<figure class="flex h-full flex-col gap-4">
-								<div class="relative aspect-[4/5] overflow-hidden rounded-3xl bg-cream-deep lg:aspect-auto lg:min-h-0 lg:flex-1">
+								<div class="relative aspect-[4/3] overflow-hidden rounded-3xl bg-cream-deep lg:aspect-auto lg:min-h-0 lg:flex-1">
 									<img
 										alt="Models wearing agbada from the Jude's Cut range"
 										class="photo absolute inset-0 h-full w-full object-cover transition-transform duration-700 ease-[cubic-bezier(0.16,1,0.3,1)] group-hover:scale-[1.04]"
@@ -334,7 +334,7 @@
 							</figure>
 						</li>
 
-						<li class="reveal group" data-reveal-delay="240">
+						<li class="reveal group col-span-2 mx-auto w-[calc(50%_-_0.5rem)] sm:col-span-1 sm:w-full" data-reveal-delay="240">
 							<a class="block" href="shop.html">
 								<figure class="flex flex-col gap-2">
 									
@@ -408,7 +408,7 @@
 					<div class="reveal order-2 lg:order-1" data-reveal-delay="80">
 						<img
 							alt="African wax print fabric panels at the Jude's Cut studio"
-							class="photo aspect-[4/5] w-full rounded-3xl border border-gold/20 object-cover"
+							class="photo mx-auto aspect-[4/5] w-full max-w-sm rounded-3xl border border-gold/20 object-cover lg:max-w-none"
 							width="1000"
 							height="1250"
 							loading="lazy"
@@ -451,7 +451,7 @@
 						</blockquote>
 					</div>
 
-					<div class="mt-8 flex items-center justify-center gap-2.5" data-review-dots>
+					<div class="mt-8 flex items-center justify-center gap-0" data-review-dots>
 						<button class="review-dot" type="button" data-review-dot="0" aria-label="Show review 1" aria-current="true"></button>
 						<button class="review-dot" type="button" data-review-dot="1" aria-label="Show review 2"></button>
 						<button class="review-dot" type="button" data-review-dot="2" aria-label="Show review 3"></button>
@@ -496,19 +496,19 @@
 
 				<nav aria-label="Footer">
 					<h3 class="mb-3 text-base font-semibold">Explore</h3>
-					<div class="flex flex-col items-start gap-2 text-[0.95rem] text-ink-soft">
-						<a class="transition-colors hover:text-ink" href="#shop">Range</a>
-						<a class="transition-colors hover:text-ink" href="#bestsellers">Best sellers</a>
-						<a class="transition-colors hover:text-ink" href="#promise">Fit promise</a>
+					<div class="flex flex-col items-start gap-1 text-[0.95rem] text-ink-soft">
+						<a class="py-1 transition-colors hover:text-ink" href="#shop">Range</a>
+						<a class="py-1 transition-colors hover:text-ink" href="#bestsellers">Best sellers</a>
+						<a class="py-1 transition-colors hover:text-ink" href="#promise">Fit promise</a>
 					</div>
 				</nav>
 
 				<div>
 					<h3 class="mb-3 text-base font-semibold">Contact</h3>
-					<div class="flex flex-col items-start gap-2">
-						<a class="text-[0.95rem] text-ink-soft transition-colors hover:text-ink" href="mailto:hello@judescut.com">hello@judescut.com</a>
+					<div class="flex flex-col items-start gap-1">
+						<a class="py-1 text-[0.95rem] text-ink-soft transition-colors hover:text-ink" href="mailto:hello@judescut.com">hello@judescut.com</a>
 						<a
-							class="inline-flex items-center gap-1.5 text-[0.95rem] text-ink-soft transition-colors hover:text-ink"
+							class="inline-flex items-center gap-1.5 py-1 text-[0.95rem] text-ink-soft transition-colors hover:text-ink"
 							href="https://wa.me/2347048301137"
 							target="_blank"
 							rel="noopener"

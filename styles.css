@@ -120,6 +120,17 @@ body {
 }
 
 .review-dot {
+	display: inline-grid;
+	place-items: center;
+	width: 2.75rem;
+	height: 2.75rem;
+	border-radius: 999px;
+	background: transparent;
+}
+
+.review-dot::after {
+	content: '';
+	display: block;
 	width: 0.5rem;
 	height: 0.5rem;
 	border-radius: 999px;
@@ -129,11 +140,11 @@ body {
 		background-color 0.3s ease;
 }
 
-.review-dot:hover {
+.review-dot:hover::after {
 	background-color: rgba(26, 30, 38, 0.45);
 }
 
-.review-dot[aria-current='true'] {
+.review-dot[aria-current='true']::after {
 	width: 1.75rem;
 	background-color: var(--color-royal);
 }
