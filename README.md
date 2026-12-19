@@ -1,24 +1,20 @@
 # Jude's Cut
 
 Landing page. Static HTML + Tailwind CSS v4 (browser build, no install, no build step)
-+ vanilla JavaScript. Two client-facing variants share one brand (royal blue + cream),
-one product set, one photography set.
++ vanilla JavaScript. One storefront direction in warm cream + royal blue with one
+product set and one photography set.
 
-| | Variant A, Warm gallery | Variant B, Midnight boutique |
-|---|---|---|
-| Where | `index.html` | `variant-b/index.html` |
+`shop.html` is the shared store catalog: best-seller cards link to it,
+it carries its own "Shop" nav link, and prices there are placeholders.
+| Theme | Light cream, locked |
+| Type | Outfit, sentence case |
+| Shape system | Pills + 24px media |
+| Hero | Editorial split: poster type left, mannequin cutout right |
+| Range | Asymmetric editorial image grid |
+| Best sellers | Uniform product grid (5 items) |
+| Proof | Centered quote band, then royal CTA band |
 
-`shop.html` is the shared store catalog: best-seller cards on both variants link to it,
-it carries its own "Shop" nav link on both variants, and prices there are placeholders.
-| Theme | Light cream, locked | Deep ink, locked |
-| Type | Outfit, sentence case | Bricolage Grotesque, sentence case |
-| Shape system | Pills + 24px media + arch hero | Pills + 24px media + 32px feature panel |
-| Hero | Full-bleed poster, cream scrim | Full-width rounded photo plate, centered overlay copy |
-| Range | Asymmetric editorial image grid | Category snap rail, landscape cards, arrows |
-| Best sellers | Uniform 3-column product grid | Product snap rail, portrait cards, arrows |
-| Proof | Centered quote band, then royal CTA band | Rounded royal panel: quote + commitments |
-
-Open `choose.html` for a one-page picker to send the client.
+`choose.html` is a simple one-page entry point linking to `index.html`.
 
 ## Run it
 
